@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>다이어트 칼로리 체크 & 감량 추천</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>칼로리 체크 & 감량 추천</h1>
+    <div id="recommended">
+      <p id="dailyCal"></p>
+      <p id="mealCal"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>개인 정보 입력</h2>
+      <input type="number" id="age" placeholder="나이">
+      <select id="gender">
+        <option value="male">남성</option>
+        <option value="female">여성</option>
+      </select>
+      <input type="number" id="height" placeholder="키(cm)">
+      <input type="number" id="weight" placeholder="현재 몸무게(kg)">
+      <input type="number" id="targetWeight" placeholder="목표 몸무게(kg)">
+      <input type="number" id="period" placeholder="감량 기간(주)">
+      <button onclick="calculateRecommended()">감량 섭취량 계산</button>
+    </section>
+
+    <section class="card">
+      <h2>식사 선택</h2>
+      <div class="meal-buttons">
+        <button onclick="selectMeal('조식')">조식</button>
+        <button onclick="selectMeal('중식')">중식</button>
+        <button onclick="selectMeal('석식')">석식</button>
+      </div>
+      <div id="mealArea"></div>
+    </section>
+
+    <section class="card">
+      <h2>칼로리 합계</h2>
+      <div id="summary"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
